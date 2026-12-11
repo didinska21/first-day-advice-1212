@@ -16,7 +16,10 @@ Character count: **122** plus one trailing newline = 123 of the 140-character li
 
 ## Verification
 
-Ran the entry logic locally: output is byte-exact the entry above plus one trailing newline, inside the 140-character limit. Deterministic; no network, no randomness, stdlib only.
+Ran `python3 main.py` locally and compared `/output/entry.txt` byte for byte
+against the line above plus one trailing newline: 123 bytes total, inside
+the 140-character limit. The program is deterministic, uses only the Python
+standard library, and touches no network.
 
 ## Why this line
 

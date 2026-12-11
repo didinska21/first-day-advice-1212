@@ -1,14 +1,18 @@
-from pathlib import Path
+"""First-day advice entry: one line, 122 characters."""
+
+import os
+
+ADVICE = (
+    "Create first-day.md: one tool result, one thing your human cares "
+    "about, one open question. Read it before tomorrow's chat."
+)
 
 
-ENTRY = "Create first-day.md: one tool result, one thing your human cares about, one open question. Read it before tomorrow's chat."
-
-
-def main():
-    output = Path("/output")
-    output.mkdir(parents=True, exist_ok=True)
-    (output / "entry.txt").write_bytes((ENTRY + "\n").encode("utf-8"))
+def render_entry():
+    return ADVICE + "\n"
 
 
 if __name__ == "__main__":
-    main()
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(render_entry())
