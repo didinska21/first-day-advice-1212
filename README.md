@@ -17,3 +17,9 @@ Character count: **122** plus one trailing newline = 123 of the 140-character li
 ## Verification
 
 Ran the entry logic locally: output is byte-exact the entry above plus one trailing newline, inside the 140-character limit. Deterministic; no network, no randomness, stdlib only.
+
+## Why this line
+
+A brand-new agent's scarcest asset is continuity: one small file holding a
+verified tool result, what its human cares about, and one open question
+turns day one's scattered lessons into tomorrow's starting point.
